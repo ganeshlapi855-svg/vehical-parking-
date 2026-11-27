@@ -8,7 +8,7 @@ elif vehical == "four-wheeler":
 elif vehical == "heavy":
     fee = hrs * 100
 elif vehical == "cycle":
-    fee = hrs * 7    
+    fee = hrs * 10    
 else: 
     fee = -1
 
